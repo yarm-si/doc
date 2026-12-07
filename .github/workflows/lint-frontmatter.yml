@@ -1,0 +1,35 @@
+name: Lint frontmatter
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  frontmatter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required frontmatter keys
+        run: |
+          set -euo pipefail
+          required=(id title slug category summary keywords updated_at)
+          fail=0
+          while IFS= read -r -d '' file; do
+            base=$(basename "$file")
+            if [[ "$base" == "README.md" || "$base" == "CONTRIBUTING.md" ]]; then
+              continue
+            fi
+            if ! head -n 1 "$file" | grep -qx '---'; then
+              echo "Missing frontmatter: $file"
+              fail=1
+              continue
+            fi
+            for key in "${required[@]}"; do
+              if ! awk 'BEGIN{fm=0} /^---$/{fm++; next} fm==1 && $0 ~ "^"key":" {found=1} fm>=2{exit} END{exit !found}' key="$key" "$file"; then
+                echo "Missing key '$key' in $file"
+                fail=1
+              fi
+            done
+          done < <(find . -name '*.md' -print0)
+          exit $fail
