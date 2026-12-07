@@ -25,13 +25,13 @@ Adicione o servidor remoto (sem API key):
 {
   "mcpServers": {
     "yarm-docs": {
-      "url": "https://yarm.si/mcp/product-docs"
+      "url": "https://yarm.com.br/mcp/product-docs"
     }
   }
 }
 ```
 
-Instruções e tools: https://yarm.si/ajuda/mcp
+Instruções e tools: https://yarm.com.br/ajuda/mcp
 
 ## Conteúdo
 

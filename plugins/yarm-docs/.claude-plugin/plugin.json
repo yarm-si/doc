@@ -1,11 +1,11 @@
 {
     "name": "yarm-docs",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Documentação de produto da Yarm via MCP público (busca e leitura, sem autenticação).",
     "author": {
         "name": "Yarm",
-        "url": "https://yarm.si"
+        "url": "https://yarm.com.br"
     },
-    "homepage": "https://yarm.si/ajuda/mcp",
+    "homepage": "https://yarm.com.br/ajuda/mcp",
     "keywords": ["yarm", "docs", "help-center", "mcp", "saas"]
 }

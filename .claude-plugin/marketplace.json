@@ -2,7 +2,7 @@
     "name": "yarm-docs-marketplace",
     "owner": {
         "name": "Yarm",
-        "url": "https://yarm.si"
+        "url": "https://yarm.com.br"
     },
     "metadata": {
         "description": "Plugins públicos da Yarm (documentação de produto e MCP)."
@@ -12,8 +12,8 @@
             "name": "yarm-docs",
             "source": "./plugins/yarm-docs",
             "description": "Central de Ajuda da Yarm via MCP público + skill de uso.",
-            "version": "1.0.0",
-            "homepage": "https://yarm.si/ajuda/mcp"
+            "version": "1.0.1",
+            "homepage": "https://yarm.com.br/ajuda/mcp"
         }
     ]
 }
