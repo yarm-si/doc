@@ -16,20 +16,29 @@ jobs:
           required=(id title slug category summary keywords updated_at)
           fail=0
           while IFS= read -r -d '' file; do
-            base=$(basename "$file")
-            if [[ "$base" == "README.md" || "$base" == "CONTRIBUTING.md" ]]; then
-              continue
-            fi
-            if ! head -n 1 "$file" | grep -qx '---'; then
+            # Skip non-article markdown
+            case "$file" in
+              ./README.md|./CONTRIBUTING.md|./plugins/*|./.github/*|./.claude-plugin/*)
+                continue
+                ;;
+            esac
+            first=$(head -n 1 "$file" || true)
+            if [[ "$first" != "---" ]]; then
               echo "Missing frontmatter: $file"
               fail=1
               continue
             fi
             for key in "${required[@]}"; do
-              if ! awk 'BEGIN{fm=0} /^---$/{fm++; next} fm==1 && $0 ~ "^"key":" {found=1} fm>=2{exit} END{exit !found}' key="$key" "$file"; then
+              if ! awk -v key="$key" '
+                BEGIN { fm=0; found=0 }
+                $0 == "---" { fm++; next }
+                fm == 1 && index($0, key ":") == 1 { found=1 }
+                fm >= 2 { exit }
+                END { exit !found }
+              ' "$file"; then
                 echo "Missing key '$key' in $file"
                 fail=1
               fi
             done
           done < <(find . -name '*.md' -print0)
-          exit $fail
+          exit "$fail"
