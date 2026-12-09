@@ -18,8 +18,8 @@
         {
             "name": "yarm-copilot",
             "source": "./plugins/yarm-copilot",
-            "description": "Tools do Copilot de equipe da Yarm via MCP autenticado (OAuth ou token).",
-            "version": "1.0.0",
+            "description": "Tools do Copilot de equipe da Yarm via MCP autenticado (OAuth).",
+            "version": "1.0.1",
             "homepage": "https://yarm.com.br/ajuda/mcp"
         }
     ]
