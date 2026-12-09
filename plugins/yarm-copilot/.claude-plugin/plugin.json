@@ -1,0 +1,11 @@
+{
+    "name": "yarm-copilot",
+    "version": "1.0.0",
+    "description": "Tools do Copilot de equipe da Yarm via MCP autenticado (OAuth ou token pessoal).",
+    "author": {
+        "name": "Yarm",
+        "url": "https://yarm.com.br"
+    },
+    "homepage": "https://yarm.com.br/ajuda/mcp",
+    "keywords": ["yarm", "copilot", "mcp", "saas", "operations"]
+}
