@@ -5,81 +5,95 @@ slug: /agendamentos/configuracao-da-agenda
 category: "Agenda & Agendamentos"
 audience: [merchant, gestor, operador]
 module_key: appointments
-summary: "Guia para gerenciar a agenda de atendimentos, cadastrar profissionais, definir horários de trabalho, marcar novos serviços e gerenciar status."
-keywords: ["agenda", "agendamentos", "marcar horario", "profissionais", "horario de funcionamento", "calendario de atendimento", "aguardando confirmacao", "confirmacao da equipe", "pre-agendamento"]
+summary: "Como usar a Agenda no aplicativo: profissionais, serviços, novo agendamento, quantidade em reservas com capacidade, status, confirmação da equipe e calendário."
+keywords: ["agenda", "agendamentos", "marcar horario", "profissionais", "calendario", "app", "capacidade", "aguardando confirmacao", "pre-agendamento"]
 panel_path: "/company/{tenant}/appointments"
 related_features: ["services", "team", "google_calendar", "whatsapp", "automations"]
-updated_at: "2026-12-07"
+updated_at: "2026-12-13"
 ---
 
 # Como Configurar e Gerenciar a Agenda de Atendimentos
 
-A **Agenda de Atendimentos** organiza os horários marcados da sua equipe, evitando choques de horário (*overbooking*) e enviando lembretes automáticos para clientes no WhatsApp. A cópia para o Google Agenda, quando a loja conecta a integração, acontece sozinha e não é necessária para marcar.
+A **Agenda** organiza os horários da equipe e as reservas da loja. No atendimento clássico, evita dois clientes no mesmo profissional. Com **capacidade compartilhada**, o mesmo horário pode ter várias reservas até esgotar as vagas.
+
+O dia a dia (criar, remarcar, check-in, confirmar) é no **aplicativo**, aba **Agenda**. O calendário do painel web continua listando os mesmos agendamentos.
+
+Marcar horário **não depende** do Google Agenda. A cópia para o Google, se a loja conectar, acontece em segundo plano. Veja [Google Agenda](integracao-google-calendar.md).
 
 ---
 
-## 1. Onde Acessar no Painel
+## 1. Onde acessar
 
-No menu lateral:
-1. Acesse **Agenda** (ou **Agendamentos**).
-2. Você pode visualizar a agenda em modo **Calendário Semanal/Diário** ou em formato de **Lista**.
-
----
-
-## 2. Configurações Prévias
-
-Antes de receber agendamentos:
-1. **Cadastrar Profissionais:** Acesse **Equipe > Membros** e cadastre os colaboradores que atendem clientes.
-2. **Definir Serviços e Durações:** Em **Catálogo > Serviços**, certifique-se de que os serviços possuem preço e duração em minutos configurados.
-3. **Vincular Profissional ao Serviço:** No cadastro do serviço ou do profissional, indique quem está apto a realizar cada procedimento.
+* **Aplicativo:** aba **Agenda** (visão do dia, da semana ou lista). O botão **+** abre **Novo agendamento**, **Novo evento**, **Bloquear horário**, links e Google Agenda.
+* **Painel web:** menu **Agenda** / **Agendamentos** (calendário semanal/diário ou lista). Use para consulta; configuração de capacidade e janelas é no app.
 
 ---
 
-## 3. Como Criar um Novo Agendamento Manualmente
+## 2. Configurações prévias
 
-1. Na tela da Agenda, clique no botão **+ Novo Agendamento** (ou clique diretamente no horário livre da grade).
-2. Preencha os detalhes:
-   * **Cliente:** Selecione o cliente existente ou cadastre um novo informando nome e WhatsApp.
-   * **Profissional:** Escolha o profissional que realizará o atendimento.
-   * **Serviço:** Selecione o serviço desejado (o sistema calcula o horário de término automaticamente com base na duração).
-   * **Data e Horário:** Escolha a data e hora de início.
-   * **Observações Internas:** Anotações sobre preferências do cliente ou orientações para a equipe.
-3. Clique em **Salvar Agendamento**.
+1. **Unidade e expediente:** horário de funcionamento da loja (onboarding ou Configurações da unidade). Serviços sem profissional usam esse expediente.
+2. **Profissionais:** **Equipe** no app (ou Gestão de membros no painel), com dias e horários de trabalho. Veja [Equipe e permissões](../configuracoes/equipe-e-permissoes.md).
+3. **Serviços:** **Catálogo > Serviços**, com preço e duração. Vincule profissionais nos serviços 1 para 1. Veja [Cadastrar serviços](../catalogo/servicos.md).
+4. **Dias e horários do serviço (opcional):** limite em quais dias o serviço pode ser marcado. Veja [Dias e horários, eventos e links](links-de-agendamento-e-eventos.md).
+5. **Capacidade (opcional):** se várias pessoas podem ocupar o mesmo horário. Veja [Capacidade compartilhada](capacidade-compartilhada.md).
 
 ---
 
-## 4. Status do Agendamento e Notificações
+## 3. Criar um agendamento no aplicativo
 
-Cada agendamento passa por um fluxo de status:
-* **Aguardando confirmação da equipe:** Pré-agendamento ou solicitação de remarcação pendente de validação por um administrador ou pelo profissional atribuído. Enquanto estiver nesse status, o fluxo automático de confirmação no WhatsApp não é disparado ao cliente.
-* **Reservado / Confirmado:** Agendamento garantido na grade. O cliente recebe confirmação no WhatsApp com data, hora e serviço (quando o fluxo de confirmação estiver ativo).
-* **Check-in / Em Atendimento:** Profissional iniciou o procedimento ou cliente confirmou chegada.
-* **Concluído:** Atendimento finalizado. O sistema pode encaminhar o cliente diretamente para o PDV para cobrança e pontuação de fidelidade. Instruções pós e convite para voltar (se configurados no serviço) saem pelos fluxos de automação.
-* **Cancelado:** Horário liberado imediatamente; o cliente pode ser avisado pelo fluxo de cancelamento.
+1. Na **Agenda**, toque em **+** > **Novo agendamento** (ou no horário livre).
+2. Preencha:
+   * **Serviço:** o fim do horário é calculado pela duração.
+   * **Quantidade:** aparece só em serviço **compartilhado** com máximo por reserva maior que 1 (ex.: 10 lugares). A lista de horários já considera essa quantidade.
+   * **Unidade:** se o serviço existir em mais de uma.
+   * **Cliente:** busque na base ou cadastre nome e WhatsApp na hora. Dependente, pet ou veículo, se o serviço pedir.
+   * **Profissional:** some quando o serviço **não exige profissional**.
+   * **Data e horário:** só entram faixas livres (e com vagas, no modo compartilhado). Fora da janela do serviço, a equipe pode confirmar *Agendar mesmo assim?*.
+   * **Observações** internas.
+3. Salve.
 
-### Onde configurar as mensagens ao cliente
-
-1. No menu lateral, abra **Automações > Fluxos** (veja o guia completo em [Automações e Fluxos em Canvas](../automacoes/fluxos-de-automacao.md)).
-2. Lá você ativa, edita o gatilho, as condições e o template de WhatsApp de cada fluxo do ciclo de agendamentos (confirmação, lembrete, remarcação, cancelamento, instruções e pós-atendimento), e acompanha o histórico em **Automações > Execuções de Fluxos**.
-3. Textos de **instruções antes/depois** e o **N dias do convite para voltar** ficam no cadastro de cada **Serviço** (Catálogo). O envio só ocorre se o fluxo correspondente estiver ativo e o texto/N dias estiver preenchido.
-
-Alertas para a **equipe** (novo agendamento, agendamento aguardando confirmação, cancelamento, horário alterado) ficam em **Configurações → Central de Notificações**.
+No calendário, o cartão mostra cliente, serviço, horário e, se a quantidade for maior que 1, o selo de vagas (ex.: **10 lugares**). Várias reservas compartilhando o horário aparecem como cartões distintos no mesmo bloco.
 
 ---
 
-## 5. Exigir Confirmação da Equipe antes de Confirmar o Agendamento
+## 4. Status, calendário e notificações
 
-Ideal para serviços ou situações em que o cliente (ou o Agente de IA) escolhe ou solicita uma remarcação, mas o **administrador ou profissional** precisa validar o horário antes da confirmação definitiva.
+Cada agendamento passa por:
 
-### Como configurar
-1. Acesse **Catálogo > Serviços** e edite o serviço desejado.
-2. No campo **Confirmação do agendamento**, selecione **Aguardando confirmação da equipe (Admin/Profissional)** e salve.
-3. *(Opcional — Agente de IA)* Caso queira que apenas fluxos específicos (como remarcações ou atendimentos especiais) exijam aprovação mesmo em serviços de confirmação automática, oriente nas instruções do Agente de IA para exigir confirmação da equipe ao agendar ou remarcar.
+* **Aguardando confirmação da equipe:** pré-reserva ou remarcação pendente. O fluxo automático de confirmação no WhatsApp **não** dispara ainda.
+* **Reservado / Confirmado:** horário garantido. O cliente recebe WhatsApp se o fluxo de confirmação estiver ativo.
+* **Check-in / Em atendimento:** chegada ou início.
+* **Concluído:** pode seguir para o PDV. Instruções pós e convite para voltar saem pelos fluxos, se configurados no serviço.
+* **Cancelado / Não compareceu:** vagas e horário do profissional são liberados na hora.
 
-### Como funciona na prática
-1. **Solicitação do cliente / Agente de IA:** Quando o cliente agenda ou remarca, o horário entra na agenda com o status **Aguardando confirmação da equipe**. O fluxo automático de confirmação no WhatsApp fica retido, e o Agente de IA avisa o cliente que o horário foi solicitado e aguarda confirmação da equipe.
-2. **Alerta para admin e profissional:** Os administradores/dono da empresa e o profissional atribuído recebem um alerta prioritário no **sino de notificações do painel** e via **Push no App Mobile**. Além disso, pendências de hoje e de datas futuras aparecem em destaque no **Calendário do Painel Web** e na **Home / Agenda do App Mobile**.
-3. **Confirmação e notificação ao cliente:**
-   * **No Painel Web:** Abra o agendamento no Calendário (ou na aba **Aguardando confirmação da equipe** em **Agendamentos**) e clique em **Confirmar horário**.
-   * **No App Mobile:** Toque no alerta da Home ou filtre por pendentes na Agenda, abra o agendamento e toque em **Confirmar horário e notificar cliente**.
-4. Ao confirmar, o status muda para **Reservado**, uma nota de confirmação é registrada na agenda e o cliente recebe automaticamente a mensagem de confirmação pelo WhatsApp por meio do fluxo configurado em **Automações > Fluxos** (veja [Automações e Fluxos em Canvas](../automacoes/fluxos-de-automacao.md)), caso o canal de WhatsApp e o fluxo de confirmação estejam ativos.
+Pendências de confirmação aparecem na **Home** e nos filtros da Agenda do app, e no calendário do painel. Alertas da equipe: **Configurações → Central de notificações**.
+
+### Mensagens ao cliente
+
+1. No painel, **Automações > Fluxos** ([guia](../automacoes/fluxos-de-automacao.md)).
+2. Ative gatilho, condições e template de WhatsApp (confirmação, lembrete, remarcação, cancelamento, instruções, pós).
+3. Textos de instruções antes/depois e o “N dias para voltar” ficam no **serviço**. Só enviam se o fluxo estiver ativo.
+
+---
+
+## 5. Confirmação da equipe
+
+Quando o serviço está em **Aguardando confirmação da equipe**:
+
+1. Cliente ou Agente de IA solicita o horário; o status fica pendente.
+2. Admin e profissional recebem alerta no app (push) e no sino do painel.
+3. No **app**, abra o agendamento e toque em **Confirmar horário e notificar cliente**. No painel, use **Confirmar horário**.
+4. O status vira **Reservado** e o WhatsApp de confirmação segue o fluxo, se estiver ligado.
+
+---
+
+## 6. Dúvidas frequentes
+
+**Dois clientes no mesmo horário com o mesmo profissional.**  
+No modo **exclusivo** isso é bloqueado. Para aula em grupo ou rodízio, configure [capacidade compartilhada](capacidade-compartilhada.md).
+
+**O horário sumiu da lista.**  
+Pode ser expediente, janela do serviço, antecedência mínima, deslocamento (domicílio), evento que bloqueia a agenda, ou falta de vagas no modo compartilhado.
+
+**Preciso do Google para marcar?**  
+Não. O Google só espelha o que já existe na plataforma.
