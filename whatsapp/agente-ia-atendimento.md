@@ -9,7 +9,7 @@ summary: "Aprenda a habilitar e vincular um Agente de IA ao canal de WhatsApp pa
 keywords: ["agente ia", "inteligencia artificial", "atendimento automatico", "whatsapp ia", "buffer de resposta", "robo de atendimento"]
 panel_path: "/company/{tenant}/channels"
 related_features: ["whatsapp", "ai_studio", "copilot"]
-updated_at: "2026-09-21"
+updated_at: "2026-12-13"
 ---
 
 # Como Configurar o Agente de IA para Atendimento no WhatsApp
@@ -54,7 +54,8 @@ Com o módulo de **Agentes de IA**, você pode conectar um assistente inteligent
 ## 4. Como a IA Funciona no Dia a Dia
 
 * **Recebimento de Mensagens:** Assim que um cliente envia uma mensagem no WhatsApp, o sistema inicia a contagem do buffer de resposta.
-* **Consulta de Ferramentas (Tools):** A IA consulta as informações da sua loja em tempo real (produtos disponíveis, horários de funcionamento, ofertas ativas, regras de fidelidade).
+* **Consulta de Ferramentas (Tools):** A IA consulta as informações da sua loja em tempo real (produtos disponíveis, horários de funcionamento, ofertas ativas, regras de fidelidade, **vagas da agenda**).
+* **Agendamento:** o agente só oferece horários livres. Se o serviço tiver [capacidade compartilhada](../agendamentos/capacidade-compartilhada.md), ele pergunta quantas pessoas/lugares e só mostra faixas com vaga. Serviços sem profissional (rodízio, evento) são marcados sem escolher colaborador.
 * **Transbordo para Atendimento Humano:** Caso o cliente solicite falar com uma pessoa ou a IA identifique que a dúvida foge do escopo, ela pode transferir a conversa para a fila de atendimento humano na Caixa de Entrada.
 * **Pausa Automática na Intervenção:** Se um atendente humano intervir e enviar uma mensagem manual pelo painel, as respostas automáticas da IA são pausadas para não gerar respostas duplicadas ou conflitantes.
 

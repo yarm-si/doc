@@ -78,11 +78,13 @@ Este diretório contém os artigos da documentação de produto da plataforma, e
 
 ### 📦 Catálogo & Estoque
 * [Como Cadastrar Produtos, Variações (SKUs) e Estoque](catalogo/produtos-e-variacoes.md)
-* [Como Cadastrar Serviços e Configurar Duração](catalogo/servicos.md)
+* [Como Cadastrar Serviços, Duração e Capacidade no App](catalogo/servicos.md)
 * [Como Criar Combos e Pacotes Híbridos (Produtos + Serviços)](catalogo/combos-e-pacotes.md)
 
 ### 📅 Agenda & Agendamentos
 * [Como Configurar e Gerenciar a Agenda de Atendimentos](agendamentos/configuracao-da-agenda.md)
+* [Como Configurar Capacidade Compartilhada (Várias Reservas no Mesmo Horário)](agendamentos/capacidade-compartilhada.md)
+* [Dias e Horários do Serviço, Eventos da Agenda e Links de Agendamento](agendamentos/links-de-agendamento-e-eventos.md)
 * [Como Conectar a Agenda ao Google Calendar (Google Agenda)](agendamentos/integracao-google-calendar.md)
 
 ### 🏷️ Marketing & Ofertas

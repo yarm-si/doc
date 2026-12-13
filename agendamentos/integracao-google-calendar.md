@@ -9,7 +9,7 @@ summary: "Aprenda a sincronizar os agendamentos da sua empresa com o Google Cale
 keywords: ["google calendar", "google agenda", "integracao agenda", "sincronizar calendario", "oauth google", "agenda celular"]
 panel_path: "/company/{tenant}/integrations"
 related_features: ["appointments", "services", "team"]
-updated_at: "2026-09-21"
+updated_at: "2026-12-13"
 ---
 
 # Como Conectar a Agenda ao Google Calendar (Google Agenda)
@@ -20,11 +20,12 @@ Marcar, consultar e cancelar horário na agenda da plataforma não depende desta
 
 ---
 
-## 1. Onde Acessar no Painel
+## 1. Onde acessar
 
-No menu lateral:
-1. Acesse **Configurações > Integrações** (ou **Hub de Conectores**).
-2. Localize o card do **Google Calendar**.
+* **Aplicativo (agenda pessoal de cada profissional):** aba **Agenda > + > Google Agenda**. Eventos do Google bloqueiam horários daquele colaborador. Detalhes em [Dias e horários, eventos e links](links-de-agendamento-e-eventos.md).
+* **Painel web (cópia dos agendamentos da loja):** **Configurações > Integrações** (ou **Hub de Conectores**) > card **Google Calendar**.
+
+O restante deste artigo descreve a conexão pelo **painel**.
 
 ---
 
