@@ -9,7 +9,7 @@ summary: "Organize as demandas da empresa em múltiplos quadros (Kanban e Lista)
 keywords: ["tarefas", "quadros", "boards", "kanban", "lista", "subtarefas", "delegar", "agente de ia", "filtros", "busca de tarefas", "arquivar quadro"]
 panel_path: "/company/{tenant}/tasks/board"
 related_features: ["tasks", "ai_agent", "calendar", "copilot"]
-updated_at: "2026-11-20"
+updated_at: "2026-12-14"
 ---
 
 # Como Gerenciar Tarefas, Quadros e Subtarefas da Equipe e Agentes de IA
@@ -53,7 +53,7 @@ Toda empresa possui o quadro padrão **Geral**, mas você pode criar quadros ded
 2. Escolha o **Quadro** (já vem pré-selecionado com o quadro atual).
 3. Informe o **Título** e a **Instrução** (suporta formatação Markdown com pré-visualização).
 4. Em **Responsável**, selecione uma **pessoa da equipe** (com foto/avatar) ou um **Agente de IA** disponível na busca do seletor.
-5. Opcionalmente, defina **Prazo**, **Repetir tarefa** (*Não repetir*, *Todo dia*, *Toda semana*, *Todo mês*, *Todo ano*), **Termina em** e vincule arquivos da **Biblioteca de Mídia**.
+5. Opcionalmente, defina **Prazo**, **Repetir tarefa** (*Não repetir*, *Todo dia*, *Toda semana*, *Todo mês*, *Todo ano*), **Termina em** e vincule arquivos da **Biblioteca de Mídia** (no app, o seletor navega por pastas e subpastas; veja [Biblioteca de Mídia](../marketing/biblioteca-de-midia.md)).
 6. Para tarefas atribuídas a **Agentes de IA**, a opção **Permitir ações na loja** vem desmarcada por padrão — marque-a apenas se desejar que o agente execute ações de escrita no painel.
 7. Clique em **Salvar**.
 

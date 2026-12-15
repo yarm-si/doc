@@ -9,7 +9,7 @@ summary: "Aprenda a restringir o acesso a um canal de WhatsApp para que apenas c
 keywords: ["canal restrito", "whatsapp fechado", "ia interna", "canal de testes", "controle de acesso", "gate whatsapp", "whatsapp equipe"]
 panel_path: "/company/{tenant}/channels"
 related_features: ["whatsapp", "ai_agent", "team"]
-updated_at: "2026-09-21"
+updated_at: "2026-12-14"
 ---
 
 # Como Configurar Canal de WhatsApp Restrito (Exclusivo para Equipe e Agentes de IA Internos)
@@ -17,6 +17,8 @@ updated_at: "2026-09-21"
 Por padrão, os canais de WhatsApp na plataforma operam em modo **Aberto** (*Open*), permitindo que qualquer cliente envie mensagens e seja atendido.
 
 No entanto, a plataforma possui um recurso avançado de **Controle de Acesso de Entrada (Inbound Access Gate)**, que permite transformar qualquer número de WhatsApp em uma **linha privada e fechada**, onde apenas pessoas autorizadas conseguem interagir.
+
+> **Não confundir com o pool de atribuição.** O modo restrito decide **quem pode mandar mensagem para o número**. O pool (regra do **inbox por canal**, configurada no aplicativo em **Atribuição**) decide **quem da equipe pode ser dono** da conversa. Veja [Atribuição, pool e realocação](../comunicacao/atribuicao-e-pool-de-atendimento.md).
 
 ---
 

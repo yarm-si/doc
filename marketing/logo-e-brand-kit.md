@@ -7,9 +7,9 @@ audience: [merchant, gestor]
 module_key: yarm_design
 summary: "Crie o logotipo da sua loja com IA a partir do nome e do setor, escolha entre as variações, aplique como logo oficial e deixe a plataforma montar a identidade (cores, fontes e estilo). Veja também como organizar as versões do logo e o Brand Kit."
 keywords: ["logo", "logotipo", "criar logo", "logo com ia", "brand kit", "identidade visual", "marca", "paleta de cores", "tipografia", "svg", "fundo transparente", "branding"]
-panel_path: "/company/{tenant}/design/logo"
+panel_path: "/logo"
 related_features: ["yarm_design", "onboarding", "copilot", "marketing_studio"]
-updated_at: "2026-11-26"
+updated_at: "2026-12-14"
 ---
 
 # Como Criar o Logo com IA e Montar o Brand Kit da sua Marca
@@ -18,14 +18,14 @@ O logo e o Brand Kit (cores, fontes e personalidade) alimentam tudo que a plataf
 
 ---
 
-## 1. Onde Acessar no Painel
+## 1. Onde Acessar
 
-* **Criar logo:** menu **Marketing > Design > Logotipo**.
-* **Ver e ajustar a marca:** menu **Marketing > Design > Brand kit**. O endereço antigo em Configurações redireciona para cá.
-* **Na configuração inicial:** a etapa **Sua marca** oferece "Já tenho um logo" ou "Criar logo agora".
+* **Criar logo:** no app Yarm, abra **Apps > Logotipo** (ou **Brand Kit > Criar com IA**).
+* **Ver e ajustar a marca:** no app, **Configurações > Brand Kit**; no painel web, **Marketing > Design > Brand kit**. O endereço antigo em Configurações redireciona para cá.
+* **Na configuração inicial:** a etapa **Sua marca** oferece enviar o logo ou montar o Brand Kit.
 * **Pelo assistente:** peça ao Copilot ou ao agente de Marketing, por exemplo "crie um logo para minha loja".
 
-> O menu **Design** aparece para empresas com o módulo de Design liberado no plano. O Brand Kit também abre pelo link direto para quem não tem o módulo.
+> Criar logo com IA exige o módulo de Design no plano. O Brand Kit também abre pelo link direto para quem não tem o módulo.
 
 ---
 
@@ -81,10 +81,10 @@ A identidade só conta como **completa** com logo, cores, tipografia, descriçã
 
 ## 5. Dúvidas Frequentes
 
-**O logo gerado é meu?** O arquivo gerado fica na biblioteca da sua empresa. A plataforma não faz registro de marca nem garante exclusividade do desenho; consulte um profissional se precisar proteger a marca.
+**O logo gerado é meu?** O arquivo gerado fica na [biblioteca de mídia](biblioteca-de-midia.md) da sua empresa (categoria **Logos**). A plataforma não faz registro de marca nem garante exclusividade do desenho; consulte um profissional se precisar proteger a marca.
 
 **Meu logo antigo foi substituído?** Só quando você clica em **Usar como meu logo**. Até lá, o logo atual continua valendo.
 
 **O fundo do meu logo está branco.** Logos criados a partir de 26/11/2026 já saem transparentes. Para logos mais antigos, peça ao suporte para rodar a correção.
 
-**Posso enviar meu próprio logo?** Sim: em **Logotipo**, use "Já tenho um logo" (PNG, JPG, WEBP ou SVG até 5 MB) ou edite o logo no **Brand kit**.
+**Posso enviar meu próprio logo?** Sim: no app, em **Logotipo** use "Já tem um logo?" (PNG, JPG, WEBP ou SVG até 5 MB) ou edite o logo no **Brand Kit**.

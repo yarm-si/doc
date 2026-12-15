@@ -9,7 +9,7 @@ summary: "Guia prático para gerenciar membros, departamentos, funções persona
 keywords: ["equipe", "colaboradores", "membros", "permissões", "funções", "cargos", "escopo", "profissional", "horários de atendimento", "convidar colaborador", "comissões equipe"]
 panel_path: "/company/{tenant}/team"
 related_features: ["team", "appointments", "commissions", "sales", "contacts", "tasks", "chat", "settings"]
-updated_at: "2026-11-16"
+updated_at: "2026-12-14"
 ---
 
 # Como Gerenciar a Equipe, Funções, Permissões e Horários de Atendimento
@@ -74,7 +74,7 @@ Permitem ligar ou desligar o acesso completo às áreas de gestão da empresa:
 * **Marketing** (Fidelidade, Promoções e Cupons)
 * **Comunicação** (Chat, Canais, Campanhas e, no submenu, Templates, Tags e Respostas Rápidas)
 * **Yarm Design** (item **Design** no menu Marketing)
-* **Presença Digital** (Redes Sociais, Website, Mini Site e Smart Tap no menu Marketing, e o item **Biblioteca** no menu principal)
+* **Presença Digital** (Redes Sociais, Website, Mini Site e Smart Tap no menu Marketing; o item **Biblioteca** no menu principal do painel e o ícone **Biblioteca** no app — rail do desktop ou **Apps > Biblioteca de Mídia** no celular, inclusive pastas)
 * **IA & Automações** (Copilot, Agentes IA, Automações)
 * **Time** (Membros, Departamentos e Permissões)
 * **Configurações, Integrações, Billing e Relatórios**

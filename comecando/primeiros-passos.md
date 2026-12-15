@@ -9,7 +9,7 @@ summary: "Conheça o ecossistema integrado da plataforma e siga o guia de primei
 keywords: ["get started", "comecando", "primeiros passos", "visao geral", "guia rapido", "onboarding", "configurar empresa"]
 panel_path: "/company/{tenant}/onboarding"
 related_features: ["onboarding", "whatsapp", "loyalty", "sales", "catalog"]
-updated_at: "2026-10-30"
+updated_at: "2026-12-14"
 ---
 
 # Visão Geral da Plataforma e Guia de Primeiros Passos (Get Started)
@@ -56,13 +56,13 @@ Siga esta trilha de 4 etapas para colocar sua operação no ar no mesmo dia:
 * 🔗 **Painel:** `Configurações > Dados da Empresa`
 
 ### Passo 2: Conectar o WhatsApp da Loja (3 min)
-1. Acesse **Comunicação > Canais** e clique em **Conectar Canal > WhatsApp Business**.
-2. Se você ainda não tem um Portfólio Empresarial da Meta nem um site próprio (e o módulo de Site estiver liberado no seu plano), clique em **Gerar meu domínio agora** no banner da própria tela para publicar seu subdomínio gratuito com a logo/nome da empresa em preparação e informá-lo na Meta.
+1. No **aplicativo**, abra **Apps > Integrações > WhatsApp** (ou, no painel legado, **Comunicação > Canais > Conectar Canal > WhatsApp Business**).
+2. Se você ainda não tem um Portfólio Empresarial da Meta nem um site próprio (e o módulo de Site estiver liberado no seu plano), use **Gerar meu domínio agora** quando o fluxo oferecer, para informar o site na Meta.
 3. Escolha o modo de conexão:
    * **Com coexistência:** Recomendado para continuar usando o app WhatsApp Business no celular enquanto sincroniza tudo com a plataforma.
-   * **Sem coexistência:** Atendimento 100% pelo painel na nuvem, sem depender de celular conectado.
-4. Conclua a autorização segura no popup da Meta.
-* 📖 **Guia completo:** [Como Conectar o WhatsApp da sua Empresa](file:///Users/elvislopes/Documents/Projects/erpsaas/docs/product/whatsapp/como-conectar-whatsapp.md)
+   * **Sem coexistência:** Atendimento 100% pelo sistema na nuvem, sem depender de celular conectado.
+4. Conclua a autorização segura no popup da Meta. Depois, na tela do número, configure IA e **Atribuição** (pool da equipe) conforme a operação.
+* 📖 **Guias:** [Como Conectar o WhatsApp](../whatsapp/como-conectar-whatsapp.md) · [Atribuição e pool no inbox](../comunicacao/atribuicao-e-pool-de-atendimento.md)
 
 ### Passo 3: Ativar o Programa de Fidelidade e Imprimir o QR Code (5 min)
 1. Acesse **Fidelidade > Carimbos** (ou **Cashback**).
@@ -83,7 +83,8 @@ Siga esta trilha de 4 etapas para colocar sua operação no ar no mesmo dia:
 ## 🧭 Para Onde Ir Agora?
 
 Conforme sua operação evolui, explore os recursos avançados:
-* **Automatizar Atendimento:** [Configurar Agente de IA no WhatsApp](file:///Users/elvislopes/Documents/Projects/erpsaas/docs/product/whatsapp/agente-ia-atendimento.md)
+* **Automatizar Atendimento:** [Configurar Agente de IA no WhatsApp](../whatsapp/agente-ia-atendimento.md)
+* **Distribuir conversas na equipe (inbox):** [Atribuição, pool e realocação](../comunicacao/atribuicao-e-pool-de-atendimento.md)
 * **Criar Campanhas no WhatsApp:** [Disparo de Campanhas em Massa](file:///Users/elvislopes/Documents/Projects/erpsaas/docs/product/whatsapp/campanhas-whatsapp.md)
 * **Controlar Finanças e Comissões:** [Fluxo de Caixa](file:///Users/elvislopes/Documents/Projects/erpsaas/docs/product/financeiro/transacoes-e-fluxo-de-caixa.md) e [Gestão de Comissões da Equipe](file:///Users/elvislopes/Documents/Projects/erpsaas/docs/product/financeiro/comissoes-e-equipe.md)
 * **Gerenciar Equipe e Permissões:** [Cargos e Horários de Atendimento](file:///Users/elvislopes/Documents/Projects/erpsaas/docs/product/configuracoes/equipe-e-permissoes.md)
