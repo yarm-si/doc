@@ -9,7 +9,7 @@ summary: "Gere ou melhore a foto de um serviço, produto, combo, promoção ou d
 keywords: ["gerar imagem", "foto com ia", "imagem com ia", "melhorar foto", "foto de servico", "foto de produto", "banner de promocao", "capa do mini site", "imagem express", "yarm design"]
 panel_path: "/company/{tenant}/services"
 related_features: ["yarm_design", "services", "products", "combos", "promotions", "mini_site", "marketing_studio"]
-updated_at: "2026-11-26"
+updated_at: "2026-12-14"
 ---
 
 # Como Criar ou Melhorar Fotos com IA sem Sair do Cadastro
@@ -45,7 +45,7 @@ Está cadastrando um serviço e não tem uma foto boa? Nos campos de imagem de *
 
 ## 3. Dúvidas Frequentes
 
-* **Fechei a janela antes de terminar. Perdi a imagem?** Não. As imagens ficam salvas na sua **biblioteca de mídia** (e em **Design > Minhas criações**). Ao reabrir o banner no mesmo campo, aparece **Ver resultado** com a última geração.
+* **Fechei a janela antes de terminar. Perdi a imagem?** Não. As imagens ficam salvas na sua **biblioteca de mídia** (e em **Design > Minhas criações**). Ao reabrir o banner no mesmo campo, aparece **Ver resultado** com a última geração. Veja também: [Biblioteca de Mídia e pastas](../marketing/biblioteca-de-midia.md).
 * **Ainda não salvei o cadastro. Funciona?** Sim. A imagem escolhida entra no campo e é gravada quando você salva.
 * **A IA vai inventar marca ou texto na foto?** Fotos de serviço e produto saem sem texto. Só os estilos de post e oferta colocam o título e o selo que você confirmou.
 * **Não vejo o banner.** O recurso faz parte do **Yarm Design**. Se o seu plano não inclui o módulo, o banner não aparece.

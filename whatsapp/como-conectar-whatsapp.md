@@ -9,7 +9,7 @@ summary: "Guia passo a passo para conectar o WhatsApp da sua loja à plataforma 
 keywords: ["whatsapp", "conectar whatsapp", "meta", "whatsapp business", "coexistência", "cloud api", "canais", "atendimento", "portfólio meta", "site para meta"]
 panel_path: "/company/{tenant}/support/channels/whatsapp/connect"
 related_features: ["ai_agent", "message_templates", "inbox", "balcao_qr", "website"]
-updated_at: "2026-11-27"
+updated_at: "2026-12-14"
 ---
 
 # Como Conectar o WhatsApp da sua Empresa
@@ -32,13 +32,17 @@ Antes de iniciar, certifique-se de ter:
 
 ---
 
-## 2. Onde Acessar no Painel
+## 2. Onde Acessar
 
-No menu lateral do painel da sua empresa:
-1. Acesse **Comunicação > Canais** (ou clique no atalho de WhatsApp).
-2. Clique no botão **Conectar Canal** (ou **+ Novo Canal**).
-3. Selecione o card **WhatsApp Business**.
-4. Você será direcionado para a tela de conexão (`Comunicação > Canais > Conectar WhatsApp`).
+### No aplicativo (recomendado)
+1. Abra **Apps > Integrações**.
+2. Toque em **WhatsApp** e siga o fluxo de conexão oficial (com ou sem coexistência).
+3. Após conectar, a tela do número concentra IA, **Atribuição**, nome do canal e notificações.
+
+### No painel web (legado)
+1. Acesse **Comunicação > Canais** (ou o atalho de WhatsApp).
+2. Clique em **Conectar Canal** (ou **+ Novo Canal**) e selecione **WhatsApp Business**.
+3. Você será direcionado para `Comunicação > Canais > Conectar WhatsApp`.
 
 ---
 
@@ -98,30 +102,22 @@ Se a sua empresa já possui uma WABA e um aplicativo próprio configurados no Me
 
 ## 4. Configurações Pós-Conexão
 
-Após conectar o canal, você será direcionado para a tela de edição do canal, organizada em abas:
+Após conectar, abra o canal no **aplicativo** (Integrações → WhatsApp → número). As seções principais:
 
-### 1. IA & Conversas
-* **Habilitar Agente de IA:** Ative o botão para que o agente responda automaticamente aos clientes e selecione o **Agente de IA** desejado.
-* **Buffer de Resposta (segundos):** Tempo de espera (padrão: `10` segundos) antes da IA responder, permitindo agrupar mensagens curtas enviadas em sequência pelo cliente.
-* **Mídia da IA:** Controle separado para permitir que a IA entenda **áudio** (transcrição de notas de voz), imagens, documentos e vídeos.
-* **Configurações de Atendimento:**
-  * **Auto-atribuir conversas:** Distribui novos atendimentos automaticamente entre a equipe (*Round Robin* / revezamento ou aleatório).
-  * **Exigir atribuição antes de responder:** Obriga o operador a assumir a conversa antes de responder.
-  * **Permitir reabrir conversas fechadas:** Reabre conversas finalizadas quando o contato envia uma nova mensagem.
-  * **Responsável pelas respostas do celular (Coexistência):** Define qual membro da equipe recebe o crédito e a atribuição automática quando uma resposta é enviada diretamente pelo app WhatsApp Business no telefone.
+### 1. Agente de IA
+* Habilite o agente, escolha quem atende e ajuste buffer e mídias permitidas. Detalhes em [Agente de IA no WhatsApp](agente-ia-atendimento.md).
 
-### 2. Configurações
-* **Atualizar API Key e Testar:** Permite testar a conexão com a API da Meta ou atualizar o token de acesso.
-* **Acesso de entrada:** Define se o número opera em modo **Aberto** (qualquer cliente inicia conversa) ou **Restrito** (linha fechada apenas para colaboradores, departamentos ou usuários específicos da equipe).
+### 2. Atribuição (aplicativo)
+* **Atribuir automaticamente**, estratégia (**menos ocupado** ou **aleatório**), **pool** (todos / departamentos / membros), **reabrir conversas fechadas** e **realocar se não atender** (passos de lembrete, próximo do pool ou gestor).
+* Guia completo: [Atribuição, pool e realocação no inbox](../comunicacao/atribuicao-e-pool-de-atendimento.md).
+* No painel legado, parte dessas opções ainda pode aparecer em **IA & Conversas**, além de **exigir atribuição antes de responder** e **responsável pelas respostas do celular** (coexistência), enquanto forem migradas.
 
-### 3. Link de conversa
-* Disponibiliza um link especial rastreável para compartilhar com seus clientes e contabilizar aberturas de conversa no WhatsApp.
+### 3. Canal e notificações
+* Nome interno no sistema, canal padrão, pausar recebimento e silenciar notificações do número.
 
-### 4. Modo de conexão do WhatsApp
-* Exibe se o canal opera em modo **Clássico** ou **Coexistência** e, no modo Coexistência, mostra o progresso da sincronização de contatos e histórico (além do motivo e botão de reconexão caso a Meta desconecte a sessão).
-
-### 5. Sincronizar Templates de Mensagens
-* Na listagem de canais (`Comunicação > Canais`) ou em **Modelos de Mensagens**, utilize a sincronização para importar os templates aprovados pela Meta para réguas automáticas e campanhas.
+### 4. Acesso de entrada e link (painel / recursos avançados)
+* **Acesso de entrada:** modo **Aberto** ou **Restrito** — veja [Canal restrito](canal-restrito-para-equipe.md). Não confunda com o **pool de atribuição**.
+* **Link de conversa**, status **Clássico / Coexistência** e sincronização de **templates** da Meta continuam disponíveis no fluxo de canais / modelos de mensagem.
 
 ---
 

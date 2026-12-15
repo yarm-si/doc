@@ -50,6 +50,7 @@ Este diretório contém os artigos da documentação de produto da plataforma, e
 
 ### 💬 Comunicação & WhatsApp
 * [Como Conectar o Slack e Atender pelo Inbox](comunicacao/como-conectar-slack.md)
+* [Como Configurar Atribuição Automática, Pool e Realocação no Inbox](comunicacao/atribuicao-e-pool-de-atendimento.md)
 * [Como Conectar o WhatsApp da sua Empresa (Embedded Signup)](whatsapp/como-conectar-whatsapp.md)
 * [Canal de WhatsApp Restrito (Exclusivo para Equipe e IA Interna)](whatsapp/canal-restrito-para-equipe.md)
 * [Como Configurar o Agente de IA para Atendimento no WhatsApp](whatsapp/agente-ia-atendimento.md)
@@ -92,6 +93,7 @@ Este diretório contém os artigos da documentação de produto da plataforma, e
 * [Como Criar e Gerenciar Cupons de Desconto](marketing/cupons-de-desconto.md)
 * [Como Configurar o Mini-Site e Vitrine Digital da sua Loja](marketing/mini-site-vitrine.md)
 * [Como Criar o Logo com IA e Montar o Brand Kit da sua Marca](marketing/logo-e-brand-kit.md)
+* [Como Usar a Biblioteca de Mídia, Pastas e Arquivos no App e no Painel](marketing/biblioteca-de-midia.md)
 
 ### 🤖 Inteligência Artificial
 * [Como Utilizar o Copiloto de Inteligência Artificial para Gestão](ia/copilot-do-gestor.md)

@@ -9,7 +9,7 @@ summary: "Conecte o workspace Slack da empresa ao painel para receber DMs e men�
 keywords: ["slack", "conectar slack", "inbox", "caixa de entrada", "dm slack", "menção", "automacao slack", "canais"]
 panel_path: "/company/{tenant}/support/channels/slack/connect"
 related_features: ["inbox", "automation_flows", "contacts"]
-updated_at: "2026-03-12"
+updated_at: "2026-12-14"
 ---
 
 # Como Conectar o Slack e Atender pelo Inbox
@@ -65,7 +65,7 @@ Atalho pelo hub de integrações: card de canais de comunicação com link para 
 1. Acesse **Comunicação > Chat**.
 2. Na fila, abra a conversa marcada como canal **Slack**.
 3. Responda com **texto** pelo painel (MVP: foco em texto; mídia rica fica para evoluções futuras).
-4. Use as mesmas ações do omnichannel: assumir, transferir, tags e ficha do contato.
+4. Use as mesmas ações do omnichannel: assumir, transferir, tags e ficha do contato. A **distribuição automática** (pool, auto-atribuir, realocação) é regra do inbox por canal — veja [Atribuição, pool e realocação](atribuicao-e-pool-de-atendimento.md).
 
 ### Boas práticas
 

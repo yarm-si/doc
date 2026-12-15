@@ -9,7 +9,7 @@ summary: "Aprenda a cadastrar produtos físicos, configurar variações de taman
 keywords: ["produtos", "cadastro de produtos", "variacoes", "skus", "estoque", "preco de venda", "codigo de barras"]
 panel_path: "/company/{tenant}/products"
 related_features: ["sales", "combos", "promotions"]
-updated_at: "2026-09-21"
+updated_at: "2026-12-14"
 ---
 
 # Como Cadastrar Produtos, Variações (SKUs) e Estoque
@@ -33,7 +33,7 @@ No menu lateral:
    * **Nome do Produto:** Nome claro e identificável (ex: *Camiseta Algodão Premium* ou *Café Gourmet 250g*).
    * **Categoria:** Selecione ou crie a categoria correspondente (ex: *Bebidas*, *Vestuário*).
    * **Descrição Detalhada:** Informações sobre o produto (usadas também pelo **Agente de IA** para tirar dúvidas de clientes).
-   * **Fotos do Produto:** Faça o upload de fotos de qualidade na Biblioteca de Mídias.
+   * **Fotos do Produto:** Faça o upload de fotos de qualidade na [Biblioteca de Mídia](../marketing/biblioteca-de-midia.md).
 3. **Configuração de Variações e Preço (SKUs):**
    * **Produto Simples (Sem Variação):** Informe o Preço de Venda, Preço de Custo (opcional), Código de Barras (EAN) e Quantidade em Estoque.
    * **Produto com Variações (Grade):** Se o item possui tamanhos, cores ou voltagens (ex: *P, M, G* ou *Azul, Preto*), adicione os atributos para gerar os SKUs individuais com seus respectivos estoques e preços.
