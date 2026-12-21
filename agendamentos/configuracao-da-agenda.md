@@ -47,12 +47,25 @@ Marcar horário **não depende** do Google Agenda. A cópia para o Google, se a 
    * **Quantidade:** aparece só em serviço **compartilhado** com máximo por reserva maior que 1 (ex.: 10 lugares). A lista de horários já considera essa quantidade.
    * **Unidade:** se o serviço existir em mais de uma.
    * **Cliente:** busque na base ou cadastre nome e WhatsApp na hora. Dependente, pet ou veículo, se o serviço pedir.
+   * **Convidados (opcional):** depois de escolher o cliente, toque em **+ Convidado** para incluir mais pessoas no mesmo horário (casal, família, sócios). Busque na base ou cadastre nome e WhatsApp na hora. Veja [Convidados no agendamento](#convidados-no-agendamento).
    * **Profissional:** some quando o serviço **não exige profissional**.
    * **Data e horário:** só entram faixas livres (e com vagas, no modo compartilhado). Fora da janela do serviço, a equipe pode confirmar *Agendar mesmo assim?*.
    * **Observações** internas.
 3. Salve.
 
-No calendário, o cartão mostra cliente, serviço, horário e, se a quantidade for maior que 1, o selo de vagas (ex.: **10 lugares**). Várias reservas compartilhando o horário aparecem como cartões distintos no mesmo bloco.
+No calendário, o cartão mostra cliente (com **+N** quando há convidados), serviço, horário e, se a quantidade for maior que 1, o selo de vagas (ex.: **10 lugares**). Várias reservas compartilhando o horário aparecem como cartões distintos no mesmo bloco.
+
+### Convidados no agendamento
+
+Um agendamento tem um **cliente titular** e pode ter **convidados**.
+
+* **Titular:** fica com a venda, o pacote ou sessão usada, a comissão e a avaliação. Follow-up, pedido de avaliação e convite para voltar vão só para ele.
+* **Convidados:** cada um recebe confirmação, lembrete, remarcação e cancelamento no próprio WhatsApp, com link próprio para **confirmar** e fazer **check-in**. O check-in de qualquer participante marca o agendamento como em atendimento.
+* **Notificações por pessoa:** no detalhe do agendamento, o sino ao lado do convidado liga ou desliga as mensagens só para ele. Convidado sem WhatsApp não recebe mensagens automáticas.
+* **Gerenciar depois de criado:** no app, abra o agendamento e use o bloco **Convidados** para adicionar, remover, chamar no WhatsApp ou **reenviar a confirmação**. No painel web, use **Adicionar convidado** no formulário e o quadro **Participantes** no detalhe.
+* **Capacidade compartilhada:** cada participante ocupa uma vaga; a quantidade é ajustada automaticamente. No modo exclusivo, os convidados não consomem vaga extra.
+* **Google Agenda:** convidados com e-mail aparecem como participantes do evento, sem que o Google envie convite (as mensagens saem pelos nossos fluxos). O arquivo de calendário (.ics) também lista os participantes.
+* **Agente de IA e Copiloto:** entendem pedidos como "para mim e minha esposa" e incluem os convidados. Se um convidado pedir para cancelar, só ele sai do agendamento.
 
 ---
 
@@ -94,6 +107,9 @@ No modo **exclusivo** isso é bloqueado. Para aula em grupo ou rodízio, configu
 
 **O horário sumiu da lista.**  
 Pode ser expediente, janela do serviço, antecedência mínima, deslocamento (domicílio), evento que bloqueia a agenda, ou falta de vagas no modo compartilhado.
+
+**Como marco para mais de uma pessoa?**  
+Escolha o cliente titular e adicione os demais em **+ Convidado**. Cada um recebe as mensagens no próprio WhatsApp.
 
 **Preciso do Google para marcar?**  
 Não. O Google só espelha o que já existe na plataforma.

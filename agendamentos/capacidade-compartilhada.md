@@ -97,6 +97,8 @@ A equipe ainda pode encaixar fora da janela de dias/horários (o app pergunta *A
 * Se o serviço não exige profissional, o agente agenda sem escolher colaborador.
 * Dois pedidos ao mesmo tempo não furam o limite: o segundo recebe que não há vagas suficientes.
 
+**Convidados:** quando o agendamento tem convidados (casal, família), cada participante conta como uma vaga. A quantidade nunca fica abaixo do número de pessoas, e o link público só aceita convidados até o limite definido no link. Veja [Convidados no agendamento](configuracao-da-agenda.md#convidados-no-agendamento).
+
 ---
 
 ## 6. Exemplos práticos
