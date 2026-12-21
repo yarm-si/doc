@@ -46,6 +46,7 @@ Na aba **Agenda**, toque em **+** e escolha **Novo evento** ou **Bloquear horár
 * **Bloqueia minha agenda**: clientes e o Agente de IA não marcam nesse horário. Em serviço compartilhado **com profissional**, o bloqueio consome a capacidade daquele colaborador no intervalo.
 * **Só eu**: os outros membros veem apenas "Ocupado".
 * **Participantes**: a agenda deles também fica bloqueada.
+* **Clientes**: vincule um ou mais contatos ao evento (ex.: reunião com sócios). O evento aparece no histórico de cada contato e, se ele tiver e-mail, como participante no Google Agenda.
 
 Os eventos aparecem também no calendário do painel web.
 
@@ -53,7 +54,7 @@ Os eventos aparecem também no calendário do painel web.
 
 ## 3. Google Agenda pessoal
 
-Em **Agenda > + > Google Agenda**, cada profissional conecta o próprio Google.
+Em **Agenda > + > Google Agenda** (abre **Integrações > Google Agenda**), cada profissional conecta o próprio Google.
 
 * Eventos do Google viram **"Ocupado"** (somente leitura) e bloqueiam horários. Eventos *Livre* e cancelados não bloqueiam. Dia inteiro bloqueia o dia (pode desligar).
 * Eventos criados no app vão para o Google.
@@ -74,6 +75,8 @@ Em **Agenda > + > Links de agendamento** (ou no serviço: **Link de agendamento*
 | **Minha agenda** | Reunião sem serviço do catálogo, com duração e horários próprios |
 
 Cada link tem antecedência mínima, janela máxima (dias à frente), intervalo entre reuniões, confirmação manual opcional e campos extras (e-mail, observações).
+
+**Convidados por agendamento:** defina quantas pessoas o cliente pode incluir além dele (0 desliga). Com o limite ligado, a página mostra **+ Adicionar convidado**; cada convidado informa nome e WhatsApp ou e-mail, e o contador indica quantos ainda cabem. A tela de confirmação lista todos e avisa que cada um recebe os lembretes. Em serviço compartilhado, cada convidado ocupa uma vaga.
 
 Se o serviço for **compartilhado**, o link (e o Agente de IA) só oferece horários com vagas para a quantidade pedida. Sem profissional obrigatório, o cliente não escolhe colaborador.
 
